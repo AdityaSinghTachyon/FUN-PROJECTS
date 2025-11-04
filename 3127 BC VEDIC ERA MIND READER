@@ -1,0 +1,165 @@
+import time
+
+print("Starting .....")
+time.sleep(3)
+print("")
+
+print("Successfully initiated ")
+time.sleep(3)
+print("")
+
+print("MONEY DREAM SIMULATOR")
+time.sleep(3)
+print("")
+print("प्राचीनभारते वैदिकसंस्कृतिः, दिव्यलोकस्य अधिपतये इन्द्रदेवाय कृतज्ञता।")
+print("")
+time.sleep(2)
+print("--------------------------------------------------------------------------------------")
+time.sleep(1)
+
+print("--------------------------------------------------------------------------------------")
+time.sleep(2)
+print("")
+
+name = input("Enter your name : ")
+print("")
+time.sleep(1)
+print("Welcome", name, ", I am Aditya Singh, known as Tachyon.")
+time.sleep(2)
+print("")
+
+choice = input("Do you want to continue? (yes/no): ").strip().lower()
+
+# ✅ Fixed condition — now correctly detects yes/no regardless of spaces or case
+if choice in ["yes", "y"]:
+    print("Program continues...")
+    time.sleep(2)
+    print("Running main program...")
+    time.sleep(3)
+    print("")
+
+    print("--------------------------------------------------------------------------------------")
+    time.sleep(2)
+    print("This unknown program script was found in the remains of ancient civilization of India.")
+    time.sleep(3)
+    print("")
+
+    print("The author of this code still remains unknown.")
+    time.sleep(3)
+    print("")
+
+    print("""The similarity between Guido's python script and the ancient""")
+    time.sleep(1)
+    print("")
+    print("अजगर लिपि 🐍🐍🐍🐍🐍🐍🐍🐍🐍")
+    print("")
+    print("""~~AJGAR~~ script still haunts people.""")
+    time.sleep(3)
+    print("")
+
+    print("""Theory says that the author belongs to the race of""")
+    time.sleep(1)
+    print("""Ultimate NAGA races, and they hold a rivalry against my friend GUIDO.""")
+    time.sleep(3)
+    print("--------------------------------------------------------------------------------------")
+    time.sleep(2)
+    print("")
+
+    print("If you hold the desire to uncover THE MYSTERIES OF YOUR BRAIN, Go Ahead")
+    time.sleep(2)
+    print("")
+    print("यदि ते मस्तिष्कस्य रहस्यानि उद्घाटितुम् इच्छा अस्ति, तदा अग्रे गच्छ")
+    print("")
+    print("--------------------------------------------------------------------------------------")
+    time.sleep(2)
+
+    print("*RULES")
+    time.sleep(2)
+    print("")
+
+    # 1
+    print("*The currency system still persists from the ancient age.")
+    print("*MOHAR - Gold coins equivalent to 1800 Indian rupees.")
+    print("")
+    time.sleep(3)
+
+    # 2
+    print("*Tweaks done by me Aditya Singh, to save you from the curse of Tutankhamun.")
+    print("*Input your amount in Indian rupees, the program will convert it into mohar.")
+    time.sleep(2)
+    print("*But carefully input the value you desire, or else .......")
+    print("")
+    print("--------------------------------------------------------------------------------------")
+    time.sleep(2)
+
+    print("त्वदीया नियतिः प्रतीक्षते।")
+    print("")
+    time.sleep(2)
+
+    def moneymindset(a):
+        if a > 1000000000:
+            print("That's a lot of money, YOU SICK DUDE!")
+            print("")
+            print("....checking the input....", a, "hmmm that's some good mohars धन्यवादः महात्मन् ")
+            print("""You are a hard worker because you fear failure itself.
+                  You don’t want to be a common man.
+                   You want the riches of the world.
+                  But you only displayed your generosity in an artificial program which costs no money.
+                  Maybe you are heartless but definitely money-minded.""")
+        else:
+            print("")
+            print("")
+            print("...the input feels")
+            time.sleep(1)
+            print("")
+            
+            print("....")
+            time.sleep(1)
+            print("")
+            
+            print("too.. li..ght..")
+            time.sleep(1)
+            print("")
+
+            print("light", a, "WHAT!")     
+            print("")
+            time.sleep(2) 
+            print(a, "WHAT THE HEWLLLLL MAANNNN !!!!   किं नरकं पुरुष! 😡🤡😈🐍")   
+            time.sleep(4)
+            print("")
+            
+            print(a, "mohars 😡😡😡😡😡😡")
+            time.sleep(2)
+            print("")
+            
+            print("How do you feed yourself dude 🤡🤡🤡🤡")
+            time.sleep(2)
+            print("")
+            
+            print("Get a job Dude ")
+            time.sleep(2) 
+            print("")
+            print("🤡🤡🤡🤡🤡🤡🤡🤡🤡🤡🤡")
+            time.sleep(2) 
+            print("")
+            print("🤡🤡🤡🤡🤡🤡🤡🤡🤡🤡🤡")
+            time.sleep(3) 
+            print("")
+            print("🤡🤡🤡🤡🤡🤡🤡🤡🤡🤡🤡")
+
+    b = int(input("How much money can you donate to the Great Priest 🗿 : "))
+    time.sleep(2)
+    print("")
+    print("")
+    print("Converting", b, "into MOHARS...")
+
+    a = b * 1800
+    moneymindset(a)
+
+    print(" Get a JOB BROOOOOOO 😭")
+    time.sleep(3)
+
+else:
+    print("")
+    print(" GOOD BYE ")
+    time.sleep(1)
